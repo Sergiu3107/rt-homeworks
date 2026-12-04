@@ -39,3 +39,6 @@ modules.order
 
 # Setări locale Docker Compose (porturi, fișierele alese pe server)
 .env
+
+# Specificații locale comune ale temelor
+HOMEWORK_SPECS.md
